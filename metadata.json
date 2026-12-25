@@ -1,0 +1,6 @@
+{
+  "name": "پارس: ظهور امپراتوری",
+  "description": "بازی استراتژی دوبعدی HTML5 با الهام از Stick War: Legacy در فضای ایران باستان و امپراتوری هخامنشی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

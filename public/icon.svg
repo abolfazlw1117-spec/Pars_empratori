@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#3a1914" />
+      <stop offset="100%" stop-color="#120d0a" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe580" />
+      <stop offset="50%" stop-color="#f5c542" />
+      <stop offset="100%" stop-color="#b47812" />
+    </linearGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8212b" />
+      <stop offset="100%" stop-color="#6b1017" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+  <circle cx="256" cy="256" r="204" fill="none" stroke="url(#goldGrad)" stroke-width="10" opacity="0.85" />
+  <circle cx="256" cy="256" r="184" fill="url(#crimsonGrad)" stroke="#1a0d0a" stroke-width="6" />
+
+  <!-- Winged Faravahar / Achaemenid Emblem -->
+  <path d="M98 228 Q165 180 256 220 Q347 180 414 228 L392 252 Q335 232 256 250 Q177 232 120 252 Z" fill="url(#goldGrad)" stroke="#1a0d0a" stroke-width="6" stroke-linejoin="round" />
+  <path d="M132 255 L380 255 L356 276 L156 276 Z" fill="url(#goldGrad)" stroke="#1a0d0a" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Central Sun Ring & Crown -->
+  <circle cx="256" cy="236" r="34" fill="#120d0a" stroke="url(#goldGrad)" stroke-width="10" />
+  <path d="M214 190 L226 140 L244 166 L256 126 L268 166 L286 140 L298 190 Z" fill="url(#goldGrad)" stroke="#1a0d0a" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Crossed Persian Akinakes Swords -->
+  <path d="M172 364 L318 282 L334 294 L184 378 Z" fill="#f9f1e4" stroke="#1a0d0a" stroke-width="4" />
+  <path d="M340 364 L194 282 L178 294 L328 378 Z" fill="#f9f1e4" stroke="#1a0d0a" stroke-width="4" />
+  <path d="M226 286 L256 382 L286 286 Z" fill="url(#goldGrad)" stroke="#1a0d0a" stroke-width="5" stroke-linejoin="round" />
+</svg>
